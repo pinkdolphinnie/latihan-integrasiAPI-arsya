@@ -1,0 +1,14 @@
+{
+    "contacts": [
+        {
+            "id": 1,
+            "Nama": "Arsya Fathika",
+            "NPM": "10124203"
+        },
+        {
+            "id": 2,
+            "Nama": "Jane Doe",
+            "NPM": "11124309"
+        }
+    ]
+}
